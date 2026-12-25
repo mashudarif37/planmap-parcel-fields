@@ -1,0 +1,20 @@
+{
+  "name": "planmap-parcel-fields",
+  "version": "1.0.0",
+  "description": "Keep selected attributes in a parcel layer.",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "planmap-parcel-fields": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
