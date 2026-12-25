@@ -4,10 +4,8 @@ Keep selected attributes in a parcel layer. Requires Node.js 18+.
 
 ## Install from GitHub
 
-Replace `OWNER` with the GitHub account hosting this repository.
-
 ```sh
-npm install --global github:OWNER/planmap-parcel-fields
+npm install --global github:mashudarif37/planmap-parcel-fields
 ```
 
 ## Use with QGIS
