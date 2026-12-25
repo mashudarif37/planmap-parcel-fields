@@ -2,6 +2,14 @@
 
 Keep selected attributes in a parcel layer. Requires Node.js 18+.
 
+## How it works
+
+```text
+Parcel attributes  →  keep zone and homes  →  same parcel outlines
+```
+
+![The output retains zone and homes and drops the survey column.](docs/example.png)
+
 ## Install from GitHub
 
 ```sh
